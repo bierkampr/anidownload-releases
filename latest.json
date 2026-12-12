@@ -1,8 +1,8 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0.0",
-  "apkUrl": "https://github.com/bierkampr/anidownload-releases/releases/download/v1.0.0/AniDownload-v1.0.0.apk",
-  "sha256": "2c5ac5c370ddf1d10990ac7dcaaee44f0a0f9cc39c779b687bc9c5c8359646b0",
-  "changelog": "- Versión inicial de AniDownload (Móvil + Android TV)\n- Streaming adaptativo, AniSkip/Anime-Skip y sincronización Supabase Realtime\n- Sistema automático de actualizaciones en segundo plano",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "apkUrl": "https://github.com/bierkampr/anidownload-releases/releases/download/v1.0.1/AniDownload-v1.0.1.apk",
+  "sha256": "4ee329737725e421b970400f17c9db348d7c66efe6d86bc4e761cf9e4773f4f5",
+  "changelog": "- Prueba de actualización automática en segundo plano (v1.0.1)",
   "mandatory": false
 }
