@@ -1,8 +1,8 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://github.com/bierkampr/anidownload-releases/releases/download/v1.0.1/AniDownload-v1.0.1.apk",
-  "sha256": "4ee329737725e421b970400f17c9db348d7c66efe6d86bc4e761cf9e4773f4f5",
-  "changelog": "- Prueba de actualización automática en segundo plano (v1.0.1)",
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://github.com/bierkampr/anidownload-releases/releases/download/v1.0.2/AniDownload-v1.0.2.apk",
+  "sha256": "13cfbe211ab06770bfbd1c67ab34a1ff110a0c609b0a807a7b21fe04bf2fe8e4",
+  "changelog": "- Fix audio en VOE (HLS master.m3u8 exclusivo para VOE)\n- DNS-over-HTTPS (DoH) para desu y magi ante bloqueos de ISP\n- Streaming directo AES-128-CTR para Transfer.it 1080p\n- Normalización MP4Upload /embed- y soporte Streamwish hgcloud.to\n- Preservar servidor preferido 1080p y optimizaciones de caché/sync en TV",
   "mandatory": false
 }
